@@ -75,10 +75,10 @@ Extract the files into `C:/projects/`. You should have the directory `C:/project
 Move into the folder and run the following commands
 
 ```
-call "%VS140COMNTOOLS%..\..\VC\vcvarsall.bat" x86
+call "%VS140COMNTOOLS%..\..\VC\vcvarsall.bat" x64
 lib /def:libnlopt-0.def
 ```
-Replace x86 with x64 on Windows 64 bit.
+Replace x64 with x86 on Windows 32 bit.
 
 ![Nlopt](images/nlopt_lib.png)
 
