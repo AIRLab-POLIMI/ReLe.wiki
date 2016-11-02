@@ -78,7 +78,7 @@ Move into the folder and run the following commands
 call "%VS140COMNTOOLS%..\..\VC\vcvarsall.bat" x64
 lib /def:libnlopt-0.def
 ```
-Replace x64 with x86 on Windows 32 bit.
+*Attention:* replace x64 with x86 on Windows 32 bit with nlopt-2.4.2-dll32.
 
 ![Nlopt](images/nlopt_lib.png)
 
